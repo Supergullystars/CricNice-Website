@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cricnice",
+      "sha256_cert_fingerprints": [
+        "FA:61:74:D0:4A:0F:E8:8B:A0:9C:E6:28:EC:2E:BB:0D:1C:AF:8F:0E:FA:BF:0B:A3:F3:3D:6A:43:AC:D0:A6:F3"
+      ]
+    }
+  }
+]
