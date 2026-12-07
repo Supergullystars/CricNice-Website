@@ -176,7 +176,8 @@ function App() {
 
           <div className="footer-links">
            <a href="/privacy/">Privacy Policy</a>
-           <a href="/terms/">Terms</a>
+           <a href="/terms/">Terms of Use</a>
+           <a href="/delete-account/">Delete account</a>
           </div>
         </div>
 
